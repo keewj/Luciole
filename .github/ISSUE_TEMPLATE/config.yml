@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 官网留言（普通建议 / 非公开反馈）
+    url: https://myluciole.org/#feedback
+    about: 无需 GitHub 账号；不希望公开或涉及资料/隐私的反馈请使用此处。
+  - name: 私密报告安全漏洞
+    url: https://github.com/keewj/Luciole/security/advisories/new
+    about: 安全漏洞仅通过私密入口提交，严禁在公开 Issue 披露细节。

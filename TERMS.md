@@ -1,9 +1,9 @@
 # 拾萤软件使用许可
 
-本说明适用于拾萤（Luciole）`0.3.0` 正式版（Windows x64）。
+本说明适用于拾萤（Luciole）正式版（Windows x64）。
 
 - 拾萤由个人独立开发并免费发布。个人可免费使用，企业、学校及其他组织也可免费在内部使用（包括日常办公）。
-- 欢迎分享官网 [https://myluciole.org/](https://myluciole.org/) 及本仓库 [v0.3.0 正式 Release 页面](https://github.com/keewj/Luciole/releases/tag/v0.3.0) 的链接。
+- 欢迎分享官网 [https://myluciole.org/](https://myluciole.org/) 及本仓库 [最新正式 Release 页面](https://github.com/keewj/Luciole/releases/latest) 的链接。
 - 建立第三方下载镜像、修改安装包后重新分发、捆绑销售或修改后出售，均须事先另获许可。
 - 公开提供成品安装包及说明文档并不代表授予应用源代码的开放许可。
 - 你保留对自己撰写的笔记、日程及其他原创内容的全部权利。使用他人受保护的作品时，请遵守相应许可与版权规定。
